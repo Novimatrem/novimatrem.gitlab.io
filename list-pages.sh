@@ -15,5 +15,7 @@ rm -rf out1.txt
 rm -rf out2.txt
 echo ""
 echo "Saved to list-pages-out.txt"
+echo ""
+echo "Put contents into openallurls.com"
 # EOF
 
