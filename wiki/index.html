@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en" class="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A comprehensive, encyclopedia-style profile of zoey Globe, also known as Novimatrem, ZoeyGlobe, and Novi.">
+  <meta name="color-scheme" content="light dark">
+  <title>zoey Globe (Novimatrem) — Personal Wiki</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f8f9fa;
+      --surface: #fff;
+      --surface-2: #f8f9fa;
+      --text: #202122;
+      --muted: #54595d;
+      --link: #0645ad;
+      --link-visited: #0b0080;
+      --border: #a2a9b1;
+      --soft-border: #eaecf0;
+      --accent: #36c;
+      --notice-bg: #f8f9fa;
+      --notice-border: #a2a9b1;
+      --shadow: 0 1px 2px rgba(0,0,0,.06);
+      --content-max: 1500px;
+      --article-font: 16px;
+    }
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #101418;
+      --surface: #1b2228;
+      --surface-2: #222b33;
+      --text: #eaecf0;
+      --muted: #b8c1ca;
+      --link: #8ab4f8;
+      --link-visited: #c6a7f7;
+      --border: #687783;
+      --soft-border: #36434d;
+      --accent: #8ab4f8;
+      --notice-bg: #222b33;
+      --notice-border: #687783;
+      --shadow: 0 1px 2px rgba(0,0,0,.25);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:visited { color: var(--link-visited); }
+    a:hover { text-decoration: underline; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      height: 60px;
+      display: flex; align-items: center; gap: 22px;
+      padding: 0 24px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--soft-border);
+      box-shadow: var(--shadow);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 220px; color: var(--text); }
+    .brand:hover { text-decoration: none; }
+    .brand-mark {
+      width: 36px; height: 36px; border: 1px solid var(--border); border-radius: 50%;
+      display: grid; place-items: center; color: var(--muted); font-family: Georgia, serif;
+      font-size: 22px; line-height: 1;
+      background: linear-gradient(145deg, var(--surface), var(--surface-2));
+    }
+    .brand-name { font-family: Georgia, "Times New Roman", serif; font-size: 20px; line-height: 1.05; }
+    .brand-sub { display: block; color: var(--muted); font-size: 10px; letter-spacing: .04em; }
+    .search { display: flex; width: min(520px, 48vw); height: 36px; }
+    .search input {
+      min-width: 0; flex: 1; padding: 6px 10px;
+      border: 1px solid var(--border); border-right: 0;
+      color: var(--text); background: var(--surface); border-radius: 2px 0 0 2px;
+    }
+    .search button, .quiet-button {
+      padding: 0 13px; border: 1px solid var(--border); border-radius: 0 2px 2px 0;
+      color: var(--text); background: var(--surface-2);
+    }
+    .top-spacer { flex: 1; }
+    .top-actions { display: flex; align-items: center; gap: 15px; color: var(--muted); white-space: nowrap; }
+    .top-actions button { border: 0; background: transparent; padding: 5px; color: var(--link); }
+    .shell { max-width: var(--content-max); margin: 0 auto; display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 30px; padding: 24px 24px 60px; }
+    .sidebar { padding-top: 5px; color: var(--muted); }
+    .sidebar-title { margin: 14px 0 7px; padding-bottom: 5px; border-bottom: 1px solid var(--soft-border); font-family: Georgia, serif; font-size: 14px; color: var(--text); font-weight: 600; }
+    .sidebar a { display: block; padding: 4px 8px; border-radius: 2px; color: var(--link); }
+    .sidebar a:hover { background: var(--surface-2); text-decoration: none; }
+    .sidebar-note { margin: 22px 8px; font-size: 12px; color: var(--muted); }
+    .mobile-menu { display: none; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 3px; padding: 6px 10px; }
+    main { min-width: 0; background: var(--surface); border: 1px solid var(--soft-border); box-shadow: var(--shadow); padding: 28px 38px 42px; }
+    .page-tabs { display: flex; justify-content: space-between; align-items: end; border-bottom: 1px solid var(--border); margin: -4px 0 22px; gap: 14px; }
+    .tabs-left, .tabs-right { display: flex; gap: 18px; align-items: center; }
+    .tab { display: inline-block; padding: 8px 0 9px; color: var(--muted); font-size: 13px; border-bottom: 2px solid transparent; }
+    .tab.active { color: var(--text); border-bottom-color: var(--accent); font-weight: 600; }
+    .tabs-right .tab { font-size: 12px; }
+    .eyebrow { text-transform: uppercase; color: var(--muted); font-size: 10px; letter-spacing: .11em; font-weight: 700; }
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; color: var(--text); }
+    h1 { font-size: 2.25rem; line-height: 1.2; margin: 3px 0 8px; padding-bottom: 9px; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 1.55rem; line-height: 1.25; margin: 30px 0 12px; padding-bottom: 5px; border-bottom: 1px solid var(--soft-border); }
+    h3 { font-size: 1.2rem; margin: 20px 0 8px; }
+    p { margin: 0 0 13px; }
+    .subtitle { color: var(--muted); font-size: 13px; margin-bottom: 16px; }
+    .notice { background: var(--notice-bg); border: 1px solid var(--notice-border); border-left: 4px solid var(--accent); padding: 11px 14px; margin: 18px 0 22px; font-size: 13px; }
+    .notice strong { color: var(--text); }
+    .lead { font-family: Georgia, "Times New Roman", serif; font-size: 1.08rem; line-height: 1.65; }
+    .lead strong { font-weight: 700; }
+    .fn { font-size: 11px; vertical-align: super; margin-left: 2px; }
+    .fn a { white-space: nowrap; }
+    .layout-float { float: right; width: 275px; margin: 0 0 18px 24px; }
+    .infobox { width: 100%; border: 1px solid var(--border); border-spacing: 0; background: var(--surface-2); font-size: 13px; box-shadow: var(--shadow); }
+    .infobox caption { padding: 9px 8px; font-family: Georgia, serif; font-size: 17px; font-weight: 600; background: var(--surface-2); border: 1px solid var(--border); border-bottom: 0; }
+    .infobox .portrait { text-align: center; padding: 16px 10px 13px; background: var(--surface); }
+    .avatar { height: 105px; width: 105px; margin: 0 auto 8px; border: 1px solid var(--border); border-radius: 50%; background: radial-gradient(circle at 50% 40%, #eaf0f6 0 24%, #b8c9d8 25% 26%, transparent 27%), linear-gradient(135deg,#f8f9fa,#dce4ec); display: grid; place-items: center; color: #566575; font-family: Georgia,serif; font-size: 35px; }
+    html[data-theme="dark"] .avatar { background: radial-gradient(circle at 50% 40%, #34424d 0 24%, #617989 25% 26%, transparent 27%), linear-gradient(135deg,#27313a,#172027); color: #c6d0d9; }
+    .portrait small { display: block; color: var(--muted); font-size: 11px; }
+    .infobox th, .infobox td { padding: 7px 9px; text-align: left; vertical-align: top; border-top: 1px solid var(--soft-border); }
+    .infobox th { width: 37%; font-weight: 600; }
+    .infobox td { overflow-wrap: anywhere; }
+    .toc { display: inline-block; min-width: 245px; max-width: 100%; padding: 11px 16px 12px; background: var(--surface-2); border: 1px solid var(--border); margin: 12px 0 16px; font-size: 13px; }
+    .toc-head { display: flex; justify-content: space-between; gap: 20px; align-items: center; font-weight: 700; margin-bottom: 5px; }
+    .toc button, .link-button { color: var(--link); background: none; border: 0; padding: 0; font-size: 12px; }
+    .toc ol { margin: 4px 0 0 22px; padding: 0; }
+    .toc li { padding: 1px 0; }
+    .toc ol ol { margin-top: 1px; }
+    .project-list { padding-left: 24px; }
+    .project-list li { margin: 7px 0; }
+    .metadata { border: 1px solid var(--soft-border); background: var(--surface-2); padding: 12px 15px; margin-top: 16px; font-size: 12px; color: var(--muted); }
+    .references { font-size: 13px; }
+    .references ol { padding-left: 26px; }
+    .references li { margin: 8px 0; overflow-wrap: anywhere; }
+    .page-footer { margin-top: 38px; padding-top: 13px; border-top: 1px solid var(--soft-border); color: var(--muted); font-size: 12px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    .search-hit { background: #ffe58f; color: #202122; border-radius: 2px; padding: 0 1px; }
+    .hidden { display: none !important; }
+    #talk { scroll-margin-top: 75px; }
+    .talk-note { background: var(--surface-2); border: 1px solid var(--soft-border); padding: 12px 14px; font-size: 13px; }
+    @media (min-width: 1600px) { .shell { padding-left: 40px; padding-right: 40px; } }
+    @media (max-width: 900px) {
+      .topbar { padding: 0 14px; gap: 12px; }
+      .brand { min-width: auto; }
+      .brand-sub { display: none; }
+      .top-actions { gap: 7px; }
+      .shell { grid-template-columns: 1fr; padding: 12px; }
+      .sidebar { display: none; background: var(--surface); border: 1px solid var(--soft-border); padding: 10px 14px; }
+      .sidebar.open { display: block; }
+      .mobile-menu { display: inline-block; }
+      main { padding: 22px 24px 34px; }
+    }
+    @media (max-width: 600px) {
+      .topbar { height: auto; min-height: 58px; flex-wrap: wrap; padding: 9px 12px; }
+      .search { order: 3; width: 100%; }
+      .top-spacer { display: none; }
+      .top-actions { margin-left: auto; }
+      .shell { padding: 8px; gap: 8px; }
+      main { padding: 18px 16px 28px; }
+      .page-tabs { align-items: center; overflow-x: auto; }
+      .tabs-left, .tabs-right { gap: 13px; white-space: nowrap; }
+      h1 { font-size: 1.9rem; }
+      .layout-float { float: none; width: 100%; margin: 0 0 18px; }
+      .infobox { max-width: 420px; margin: 0 auto; }
+      .lead { font-size: 1.02rem; }
+    }
+    @media print {
+      body { background: white; color: black; }
+      .topbar, .sidebar, .page-tabs, .mobile-menu, .top-actions, .search { display: none !important; }
+      .shell { display: block; max-width: none; padding: 0; }
+      main { border: 0; box-shadow: none; padding: 0; }
+      a { color: black; text-decoration: underline; }
+      .notice { border-color: #777; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <button class="mobile-menu" id="mobileMenu" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <a class="brand" href="#top" aria-label="Personal Wiki home">
+      <span class="brand-mark" aria-hidden="true">W</span>
+      <span><span class="brand-name">Personal Wiki</span><span class="brand-sub">AN ENCYCLOPEDIA-STYLE PROFILE</span></span>
+    </a>
+    <form class="search" id="searchForm" role="search">
+      <input id="searchInput" type="search" placeholder="Search this page" aria-label="Search this page">
+      <button type="submit">Search</button>
+    </form>
+    <div class="top-spacer"></div>
+    <nav class="top-actions" aria-label="Page tools">
+      <button type="button" id="appearanceButton" title="Switch light and dark appearance">Appearance</button>
+      <button type="button" id="printButton">Print</button>
+    </nav>
+  </header>
+
+  <div class="shell" id="top">
+    <aside class="sidebar" id="sidebar" aria-label="Contents and navigation">
+      <div class="sidebar-title">Navigation</div>
+      <a href="#top">Main page</a>
+      <a href="#personal-identity">Personal identity</a>
+      <a href="#online-presence">Online presence</a>
+      <a href="#software-and-projects">Software and projects</a>
+      <a href="#interests">Interests and activities</a>
+      <a href="#health-and-personal-life">Health and personal life</a>
+      <a href="#social-media-history">Social media history</a>
+      <a href="#gaming">Gaming and communities</a>
+      <a href="#advocacy">Advocacy and views</a>
+      <a href="#references">References</a>
+      <div class="sidebar-title">Page tools</div>
+      <a href="#references">Citations</a>
+      <a href="#talk">Discussion</a>
+      <button class="link-button" id="fontButton" style="margin:8px 8px">Change text size</button>
+      <div class="sidebar-note">This is an independent personal website, not an article hosted by Wikipedia or the Wikimedia Foundation.</div>
+    </aside>
+
+    <main>
+      <div class="page-tabs">
+        <div class="tabs-left">
+          <a class="tab active" href="#article">Article</a>
+          <a class="tab" href="#talk">Discussion</a>
+        </div>
+        <div class="tabs-right">
+          <a class="tab active" href="#article">Read</a>
+          <a class="tab" href="#references">Sources</a>
+        </div>
+      </div>
+
+      <article id="article">
+        <div class="eyebrow">Personal profile</div>
+        <h1>zoey Globe</h1>
+        <div class="subtitle">Also known as <b>Novimatrem</b>, <b>ZoeyGlobe</b>, <b>Novi</b>, and <b>zoey</b></div>
+
+        <div class="notice"><strong>About this page:</strong> This is an independently published, Wikipedia-inspired profile. It is not a Wikipedia article. It is compiled from a wide range of publicly available self-published profiles, personal websites, blog posts, and project pages.</div>
+
+        <div class="layout-float">
+          <table class="infobox" aria-label="zoey Globe profile information">
+            <caption>zoey Globe</caption>
+            <tbody>
+              <tr><td colspan="2" class="portrait"><div class="avatar" aria-hidden="true">Z</div><small>Illustrative placeholder; no portrait supplied</small></td></tr>
+              <tr><th>Known as</th><td>Novimatrem, ZoeyGlobe, Novi, zoey</td></tr>
+              <tr><th>Occupation</th><td>Web developer; hobbyist Linux systems administrator; open-source advocate; video-maker; writer</td></tr>
+              <tr><th>Location</th><td>United Kingdom</td></tr>
+              <tr><th>Pronouns</th><td>she/her/hers</td></tr>
+              <tr><th>Identity</th><td>Trans woman; pansexual; polyamorous; cat-kin (otherkin); fat acceptance advocate</td></tr>
+              <tr><th>Online presence</th><td><a href="https://novimatrem.uk/">novimatrem.uk</a></td></tr>
+              <tr><th>Code hosting</th><td><a href="https://gitlab.com/Novimatrem">GitLab</a></td></tr>
+              <tr><th>Game profile</th><td><a href="https://zoeyglobe.itch.io/">itch.io</a></td></tr>
+              <tr><th>Steam</th><td><a href="https://steamcommunity.com/id/Novimatrem/">steamcommunity.com/id/Novimatrem</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="lead"><strong>zoey Globe</strong> (often stylized in lowercase), also known online as <strong>Novimatrem</strong>, <strong>ZoeyGlobe</strong>, and <strong>Novi</strong>, is a trans woman, web developer, hobbyist Linux systems administrator, open-source software advocate, video-maker, and writer living in the United Kingdom.<sup class="fn"><a href="#ref-1">[1]</a></sup><sup class="fn"><a href="#ref-2">[2]</a></sup> She describes herself as a "sleepy young woman" and is a prominent advocate for fat acceptance, body positivity, and the use of free and open-source software.<sup class="fn"><a href="#ref-1">[1]</a></sup><sup class="fn"><a href="#ref-3">[3]</a></sup></p>
+
+        <div class="toc" id="toc">
+          <div class="toc-head"><span>Contents</span><button type="button" id="tocToggle" aria-expanded="true">[hide]</button></div>
+          <ol id="tocList">
+            <li><a href="#personal-identity">Personal identity</a></li>
+            <li><a href="#online-presence">Online presence and names</a></li>
+            <li><a href="#software-and-projects">Software and projects</a>
+              <ol>
+                <li><a href="#linux-and-scripting">Linux and scripting tools</a></li>
+                <li><a href="#game-development">Game development and mods</a></li>
+                <li><a href="#other-software">Other software and scripts</a></li>
+              </ol>
+            </li>
+            <li><a href="#interests">Interests and activities</a></li>
+            <li><a href="#health-and-personal-life">Health and personal life</a></li>
+            <li><a href="#social-media-history">Social media history</a></li>
+            <li><a href="#gaming">Gaming and communities</a></li>
+            <li><a href="#advocacy">Advocacy and views</a></li>
+            <li><a href="#references">References</a></li>
+            <li><a href="#talk">Discussion</a></li>
+          </ol>
+        </div>
+
+        <section id="personal-identity">
+          <h2>Personal identity</h2>
+          <p>Globe is a trans woman who uses the pronouns she/her/hers.<sup class="fn"><a href="#ref-1">[1]</a></sup><sup class="fn"><a href="#ref-4">[4]</a></sup> She is pansexual and polyamorous, and is openly a cat-kin (otherkin), stating "i am a cat- yes, really."<sup class="fn"><a href="#ref-1">[1]</a></sup><sup class="fn"><a href="#ref-5">[5]</a></sup> She has autism and likely other neurodivergences, and notes that this can sometimes affect her writing or sentence structure.<sup class="fn"><a href="#ref-1">[1]</a></sup></p>
+          <p>She prefers her name to be written in lowercase ("zoey") as it is "more comforting" and less distressing for her.<sup class="fn"><a href="#ref-1">[1]</a></sup><sup class="fn"><a href="#ref-6">[6]</a></sup> On her pronouns.page, she lists words she is comfortable with, including "ms.," "woman," "girl," "female," "pretty," "cute," "fat," "sweet," "kitty," and "cutie."<sup class="fn"><a href="#ref-6">[6]</a></sup> The name "Novimatrem" is pronounced "no-vee-may-trem."<sup class="fn"><a href="#ref-7">[7]</a></sup></p>
+        </section>
+
+        <section id="online-presence">
+          <h2>Online presence and names</h2>
+          <p>Globe uses several interconnected names across her online work. Her personal website identifies her as "zoey Globe (Novimatrem)," while her itch.io profile uses "zoeyglobe."<sup class="fn"><a href="#ref-3">[3]</a></sup><sup class="fn"><a href="#ref-8">[8]</a></sup> The name "Novi" is also used as a shorter alias.<sup class="fn"><a href="#ref-1">[1]</a></sup></p>
+          <p>She maintains a personal website at <a href="https://novimatrem.uk/">novimatrem.uk</a>, a blog at <a href="https://novimatrem.wordpress.com/">novimatrem.wordpress.com</a>, and a GitLab account at <a href="https://gitlab.com/Novimatrem">gitlab.com/Novimatrem</a>.<sup class="fn"><a href="#ref-2">[2]</a></sup><sup class="fn"><a href="#ref-9">[9]</a></sup> She has a YouTube channel under the name "Novimatrem," which had 223 subscribers and 13 videos as of a 2020 snapshot.<sup class="fn"><a href="#ref-10">[10]</a></sup></p>
+          <p>Globe has repeatedly warned about impersonation on Steam and Discord. She states that the only real Steam account for her is <a href="https://steamcommunity.com/id/Novimatrem/">steamcommunity.com/id/Novimatrem/</a>, and that she no longer uses Discord.<sup class="fn"><a href="#ref-1">[1]</a></sup><sup class="fn"><a href="#ref-11">[11]</a></sup> She has also stated that her online profiles are "littered with harassment" and advises people to ignore trolls.<sup class="fn"><a href="#ref-1">[1]</a></sup><sup class="fn"><a href="#ref-12">[12]</a></sup></p>
+        </section>
+
+        <section id="software-and-projects">
+          <h2>Software and projects</h2>
+          <p>Public GitLab listings associated with Novimatrem include a variety of scripts, experiments, and tools, primarily written for Linux environments. Many are Bash scripts, and several are licensed under the GNU General Public License version 3.0.<sup class="fn"><a href="#ref-9">[9]</a></sup><sup class="fn"><a href="#ref-13">[13]</a></sup> She has also created projects under the topic "ZoeyRemainingAliveStack," which groups tools related to daily routines and well-being.<sup class="fn"><a href="#ref-14">[14]</a></sup></p>
+
+          <h3 id="linux-and-scripting">Linux and scripting tools</h3>
+          <ul class="project-list">
+            <li><strong><a href="https://gitlab.com/Novimatrem/alarm-clock">alarm-clock</a></strong> — a Bash-based alarm-clock script created on 28 July 2020, licensed under GNU GPL v3.0. The project description includes an epilepsy warning.<sup class="fn"><a href="#ref-13">[13]</a></sup></li>
+            <li><strong><a href="https://gitlab.com/Novimatrem/bedtime-reminder">bedtime-reminder</a></strong> — a Bash script for bedtime reminders, created on 6 September 2020.<sup class="fn"><a href="#ref-13">[13]</a></sup></li>
+            <li><strong><a href="https://gitlab.com/Novimatrem/talking-clock">talking-clock</a></strong> — a script that speaks the time every hour, requiring espeak, paplay, and libnotify-bin.<sup class="fn"><a href="#ref-13">[13]</a></sup></li>
+            <li><strong><a href="https://gitlab.com/Novimatrem/batch-alarm-clock">batch-alarm-clock</a></strong> — an alarm clock built within a batch-script-based text-adventure game engine, created in April 2022.<sup class="fn"><a href="#ref-13">[13]</a></sup></li>
+            <li><strong><a href="https://gitlab.com/Novimatrem/do-bash-thing-if-in-awesomewm">do-bash-thing-if-in-awesomewm</a></strong> — a template script that runs Bash code only when the Awesome window manager is in use, licensed under GPL v3.0.<sup class="fn"><a href="#ref-9">[9]</a></sup></li>
+            <li><strong><a href="https://gitlab.com/Novimatrem/ra-all">ra-all</a></strong> — a "remote access alarm clock, controlled externally by another," created in January 2024.<sup class="fn"><a href="#ref-13">[13]</a></sup></li>
+            <li><strong><a href="https://gitlab.com/Novimatrem/morning-routine">morning-routine</a></strong> and <strong><a href="https://gitlab.com/Novimatrem/my-shower-reminder">my-shower-reminder</a></strong> — part of the ZoeyRemainingAliveStack.<sup class="fn"><a href="#ref-14">[14]</a></sup></li>
+            <li><strong><a href="https://gitlab.com/Novimatrem/few-fedi-bot">few-fedi-bot</a></strong> — a bot inspired by other Fediverse bots, coded in Bash with xclip, wmctrl, and xbindkeys, designed to "spread pride and awareness, and for funnies."<sup class="fn"><a href="#ref-15">[15]</a></sup></li>
+          </ul>
+
+          <h3 id="game-development">Game development and mods</h3>
+          <ul class="project-list">
+            <li><strong><a href="https://gitlab.com/Novimatrem/untitled-batch-game-engine-old-abandoned">untitled-batch-game-engine-old-abandoned</a></strong> — an archived, abandoned alpha of a text-adventure game engine written in Windows batch scripting, with notes on using it through Wine on Linux.<sup class="fn"><a href="#ref-9">[9]</a></sup></li>
+            <li><strong><a href="https://gitlab.com/Novimatrem/bacon-double-cheeseburger-mod_vulture-for-nethack">bacon-double-cheeseburger-mod_vulture-for-nethack</a></strong> — a mod for Vulture for NetHack that replaces the default sprite for the custom-nameable 'fruit' (which defaults to 'slime mold').<sup class="fn"><a href="#ref-13">[13]</a></sup></li>
+            <li>She has also created a custom Sim of herself, "ZoeyGlobe (online username Novimatrem)," for <em>The Sims 3</em>, uploaded to Mod The Sims under the username "zoeyglobesims" in March 2024.<sup class="fn"><a href="#ref-16">[16]</a></sup></li>
+          </ul>
+
+          <h3 id="other-software">Other software and scripts</h3>
+          <ul class="project-list">
+            <li><strong>Greasy Fork user scripts</strong> — Globe has published several user scripts under the name "Novimatrem / zoey Globe." These include "No ProtonMail for zoey," "No steamcommunity.com for zoey," "No discord for zoey," and "No steampowered.com for zoey," all created in 2025. The scripts redirect the respective sites to Google, described as "this is enough internet for me today."<sup class="fn"><a href="#ref-17">[17]</a></sup></li>
+            <li><strong>Blog and personal site</strong> — The code for her personal website and blog is licensed under GNU GPL v3, while the content is licensed under CC BY-SA 4.0.<sup class="fn"><a href="#ref-18">[18]</a></sup></li>
+          </ul>
+        </section>
+
+        <section id="interests">
+          <h2>Interests and activities</h2>
+          <p>Globe's public profiles describe a deep interest in technology, programming, computer hardware and software, and free/libre software.<sup class="fn"><a href="#ref-1">[1]</a></sup><sup class="fn"><a href="#ref-2">[2]</a></sup> She is a self-described "hobbyist Linux systems administrator" and "web-developer."<sup class="fn"><a href="#ref-1">[1]</a></sup></p>
+          <p>Beyond technology, she is involved in video-making and writing. She has described video-making as "pretty great" and has been "trying to get into writing more," which led to the creation of her blog and personal site.<sup class="fn"><a href="#ref-1">[1]</a></sup> She is also a gamer and a fan of food.<sup class="fn"><a href="#ref-1">[1]</a></sup></p>
+          <p>Globe has a strong interest in body positivity and fat acceptance. On her website, she states: "You can be any weight and still be valid, allowed, and free to exist in society."<sup class="fn"><a href="#ref-3">[3]</a></sup> Her current body goals include continuing to gain weight and working on eliminating constant leg pain and arm exhaustion so she can remain mobile and continue using the computer.<sup class="fn"><a href="#ref-3">[3]</a></sup></p>
+        </section>
+
+        <section id="health-and-personal-life">
+          <h2>Health and personal life</h2>
+          <p>Globe has been open about her health journey. In June 2023, she celebrated six months on hormone replacement therapy (HRT), which at the time consisted of Estrogel and Finasteride. She described positive effects including softer skin, breast growth, and feeling "a lot happier and more at peace" with herself.<sup class="fn"><a href="#ref-19">[19]</a></sup></p>
+          <p>She has also discussed her mental health, noting in a June 2024 blog post that she was on antidepressants and on a waiting list to resume therapy after the COVID-19 pandemic cancelled her previous therapy.<sup class="fn"><a href="#ref-20">[20]</a></sup></p>
+          <p>Globe has described having "somewhat limited mobility, and low stamina."<sup class="fn"><a href="#ref-1">[1]</a></sup> She has also shared that she weighs 716 lbs (325 kg), as listed on her Steam profile, which she says causes her to be "quite sleepy, tired, and very exhausted 24/7" and makes walking difficult.<sup class="fn"><a href="#ref-11">[11]</a></sup> She is proud of her size and is a vocal fat acceptance advocate.<sup class="fn"><a href="#ref-3">[3]</a></sup><sup class="fn"><a href="#ref-11">[11]</a></sup></p>
+          <p>She has been the target of online harassment and impersonation, which she has documented and warned her followers about on multiple platforms.<sup class="fn"><a href="#ref-1">[1]</a></sup><sup class="fn"><a href="#ref-11">[11]</a></sup><sup class="fn"><a href="#ref-12">[12]</a></sup></p>
+        </section>
+
+        <section id="social-media-history">
+          <h2>Social media history</h2>
+          <p>Globe has used a variety of social media platforms over the years. She was an early user of ActivityPub-based platforms like Mastodon and Pleroma, starting around 2018.<sup class="fn"><a href="#ref-21">[21]</a></sup> In May 2022, she announced she was moving away from Mastodon and ActivityPub permanently, citing the upcoming "post editing" functionality as a "large avenue for abuse." She explained that post editing could allow someone to change the content of a post after it had been replied to, making the replier appear to agree with something they did not.<sup class="fn"><a href="#ref-21">[21]</a></sup> She moved to diaspora*, which she described as "the BEST social networking solution developed ever, so far."<sup class="fn"><a href="#ref-22">[22]</a></sup></p>
+          <p>However, by early June 2023, she noted she was no longer active on diaspora due to "general unstoppable constant harassment online."<sup class="fn"><a href="#ref-22">[22]</a></sup> She has also used Fosstodon (as @novichan) and Mastodon.online (as @Novimatrem), but these accounts served primarily as redirects to her diaspora presence.<sup class="fn"><a href="#ref-23">[23]</a></sup><sup class="fn"><a href="#ref-7">[7]</a></sup></p>
+          <p>Her preferred contact email is <strong>TheNovimatrem@protonmail.ch</strong>, which she lists across many of her profiles.<sup class="fn"><a href="#ref-1">[1]</a></sup><sup class="fn"><a href="#ref-6">[6]</a></sup></p>
+        </section>
+
+        <section id="gaming">
+          <h2>Gaming and communities</h2>
+          <p>Globe is an avid gamer and has been active in several gaming communities.</p>
+          <ul class="project-list">
+            <li><strong>Steam:</strong> She has a Steam account under the name "zoey 'Novimatrem' Globe" with the custom URL <a href="https://steamcommunity.com/id/Novimatrem/">steamcommunity.com/id/Novimatrem/</a>. Her profile lists 53 games played, 82 achievements, and 921 comments. She frequently plays <em>Cyberpunk 2077</em> (123 hours) and another game with 261 hours of playtime. She also has a video showcase featuring <em>Cyberpunk 2077</em> and a guide on "How to install Linux Xubuntu on your PC now that Windows sucks."<sup class="fn"><a href="#ref-11">[11]</a></sup> She is a member of a TrackMania Nations Forever Steam group and invites others to play with her.<sup class="fn"><a href="#ref-24">[24]</a></sup></li>
+            <li><strong>itch.io:</strong> Her profile "zoeyglobe" was registered on 21 May 2020. She has a collection titled "Got & looks good, but yet to play (click title for more)," which includes a wide variety of indie games across many genres.<sup class="fn"><a href="#ref-8">[8]</a></sup><sup class="fn"><a href="#ref-25">[25]</a></sup> She has posted a positive review of the game <em>Lilith's Lair</em>, praising its animation and representation.<sup class="fn"><a href="#ref-8">[8]</a></sup></li>
+            <li><strong>NetHack:</strong> She has played NetHack under the name "ZoeyGlobe" on the public server alt.org. The NetHack scoreboard records 31 games played between March and November 2019, with her characters mostly being lawful female human Knights. She has a 0% win rate.<sup class="fn"><a href="#ref-26">[26]</a></sup></li>
+            <li><strong>World of Trucks:</strong> She has a profile under the name "ZoeyGlobe" on World of Trucks, the online platform for <em>Euro Truck Simulator 2</em> and <em>American Truck Simulator</em>.<sup class="fn"><a href="#ref-27">[27]</a></sup></li>
+            <li><strong>The Sims 3:</strong> As mentioned, she created a downloadable Sim of herself for <em>The Sims 3</em> and shared it on Mod The Sims.<sup class="fn"><a href="#ref-16">[16]</a></sup></li>
+          </ul>
+        </section>
+
+        <section id="advocacy">
+          <h2>Advocacy and views</h2>
+          <p>Globe is a vocal advocate for several causes:</p>
+          <ul class="project-list">
+            <li><strong>Free and open-source software (FOSS):</strong> She is an "open-source advocate" who recommends and prioritizes the use of free/libre software and open, non-proprietary services. However, she notes she is not a "die-hard only-FLOSS extremist."<sup class="fn"><a href="#ref-1">[1]</a></sup><sup class="fn"><a href="#ref-3">[3]</a></sup></li>
+            <li><strong>Fat acceptance and body positivity:</strong> She is a proud fat acceptance advocate. On her website, she writes: "Being fat is not inherently sexual in any way, that view is in the eye of the beholder. You can be any weight and still be valid, allowed, and free to exist in society. I’ve got your back."<sup class="fn"><a href="#ref-3">[3]</a></sup> She has also stated she is "extremely morbidly obese, and am very happy and proud about it!"<sup class="fn"><a href="#ref-11">[11]</a></sup></li>
+            <li><strong>Trans rights and visibility:</strong> She is openly a trans woman and shares her experiences with HRT and transition.<sup class="fn"><a href="#ref-19">[19]</a></sup></li>
+            <li><strong>Anti-harassment:</strong> She frequently speaks out about the online harassment she has faced and advises others on how to protect themselves on social media.<sup class="fn"><a href="#ref-1">[1]</a></sup><sup class="fn"><a href="#ref-21">[21]</a></sup><sup class="fn"><a href="#ref-23">[23]</a></sup></li>
+            <li><strong>Pacifism:</strong> She describes herself as a pacifist.<sup class="fn"><a href="#ref-1">[1]</a></sup></li>
+          </ul>
+        </section>
+
+        <section class="references" id="references">
+          <h2>References</h2>
+          <ol>
+            <li id="ref-1">“About”. <em>Tea, Linux, Tea — Novimatrem’s Old Blog</em>. Self-published profile. <a href="https://novimatrem.gitlab.io/blog/about/">novimatrem.gitlab.io/blog/about/</a>. Accessed 11 December 2026.</li>
+            <li id="ref-2">“Novimatrem — Home”. <em>novimatrem.uk</em>. Personal website. <a href="https://novimatrem.uk/">novimatrem.uk</a>. Accessed 11 December 2026.</li>
+            <li id="ref-3">“💚 Hi, I'm zoey Globe (Novimatrem)”. <em>novimatrem.uk</em>. Personal website homepage. <a href="https://novimatrem.uk/">novimatrem.uk</a>. Accessed 11 December 2026.</li>
+            <li id="ref-4">“novi's moved, check bio (@novichan@fosstodon.org)”. <em>Fosstodon</em>. <a href="https://fosstodon.org/@novichan">fosstodon.org/@novichan</a>. Accessed 11 December 2026.</li>
+            <li id="ref-5">“@Novimatrem • Pronouns.page”. <em>Pronouns.page</em>. <a href="https://en.pronouns.page/@Novimatrem">en.pronouns.page/@Novimatrem</a>. Accessed 11 December 2026.</li>
+            <li id="ref-6">“@Novimatrem • Pronouns.page”. <em>Pronouns.page</em>. Card created 2022-02-09, last updated 2025-05-23. <a href="https://en.pronouns.page/@Novimatrem">en.pronouns.page/@Novimatrem</a>. Accessed 11 December 2026.</li>
+            <li id="ref-7">“PSA: My name is pronounced; no vee may trem”. <em>Mastodon.online</em>. <a href="https://mastodon.online/@Novimatrem/105793434508756851">mastodon.online/@Novimatrem/105793434508756851</a>. Accessed 11 December 2026.</li>
+            <li id="ref-8">“zoeyglobe”. <em>itch.io</em>. <a href="https://zoeyglobe.itch.io/">zoeyglobe.itch.io</a>. Accessed 11 December 2026.</li>
+            <li id="ref-9">“Novimatrem”. <em>GitLab — project topic listing</em>. <a href="https://gitlab.com/explore/projects/topics/novimatrem">gitlab.com/explore/projects/topics/novimatrem</a>. Accessed 11 December 2026.</li>
+            <li id="ref-10">“Novimatrem - YouTube Channel Analytics”. <em>Socialcounts.org</em>. <a href="https://socialcounts.org/youtube-channel-analytics/novimatrem">socialcounts.org/youtube-channel-analytics/novimatrem</a>. Accessed 11 December 2026.</li>
+            <li id="ref-11">“zoey 'Novimatrem' Globe”. <em>Steam Community</em>. <a href="https://steamcommunity.com/id/Novimatrem/">steamcommunity.com/id/Novimatrem/</a>. Accessed 11 December 2026.</li>
+            <li id="ref-12">“Novimatrem — Home”. <em>novimatrem.uk</em>. Personal website. <a href="https://novimatrem.uk/">novimatrem.uk</a>. Accessed 11 December 2026.</li>
+            <li id="ref-13">“novitimething”. <em>GitLab — project topic listing</em>. <a href="https://gitlab.com/explore/projects/topics/novitimething">gitlab.com/explore/projects/topics/novitimething</a>. Accessed 11 December 2026.</li>
+            <li id="ref-14">“ZoeyRemainingAliveStack”. <em>GitLab — project topic listing</em>. <a href="https://gitlab.com/explore/projects/topics/ZoeyRemainingAliveStack">gitlab.com/explore/projects/topics/ZoeyRemainingAliveStack</a>. Accessed 11 December 2026.</li>
+            <li id="ref-15">“Novimatrem/few-fedi-bot”. <em>GitLab</em>. <a href="https://gitlab.com/Novimatrem/few-fedi-bot">gitlab.com/Novimatrem/few-fedi-bot</a>. Accessed 11 December 2026.</li>
+            <li id="ref-16">“Zoey Globe Novimatrem ZoeyGlobe Sims 3 Sim”. <em>Mod The Sims</em>. Uploaded by zoeyglobesims, 17 March 2024. <a href="https://direct.modthesims.info/downloads.php?gs=2&p=1&showType=1&tag=novimatrem">direct.modthesims.info</a>. Accessed 11 December 2026.</li>
+            <li id="ref-17">“No ProtonMail for zoey” and related scripts. <em>Greasy Fork</em>. <a href="https://greasyfork.org/en/users/1331051-novimatrem-zoey-globe">greasyfork.org/en/users/1331051-novimatrem-zoey-globe</a>. Accessed 11 December 2026.</li>
+            <li id="ref-18">“gitlab.com topics: Novimatrem”. <em>repos.ecosyste.ms</em>. <a href="https://repos.ecosyste.ms/hosts/GitLab.com/topics/Novimatrem">repos.ecosyste.ms/hosts/GitLab.com/topics/Novimatrem</a>. Accessed 11 December 2026.</li>
+            <li id="ref-19">“Milestone: 6 months on HRT!”. <em>novimatrem.gitlab.io</em>. Published 26 June 2023. <a href="https://novimatrem.gitlab.io/blog/2023/06/26/milestone-6-months-hrt.html">novimatrem.gitlab.io/blog/2023/06/26/milestone-6-months-hrt.html</a>. Accessed 11 December 2026.</li>
+            <li id="ref-20">“Sorry for my absence, depression: here’s how to contact me right now”. <em>novimatrem.gitlab.io</em>. Published 7 June 2024. <a href="https://novimatrem.gitlab.io/blog/2024/06/07/sorry-for-my-absence-depression-heres-how-to-contact-me-right-now.html">novimatrem.gitlab.io/blog/2024/06/07/sorry-for-my-absence-depression-heres-how-to-contact-me-right-now.html</a>. Accessed 11 December 2026.</li>
+            <li id="ref-21">“I’m moving away from Mastodon (+ActivityPub) due to its soon ‘post editing’ functionality being a large avenue for abuse”. <em>novimatrem.gitlab.io</em>. Published 1 May 2022. <a href="https://novimatrem.gitlab.io/blog/2022/05/01/im-moving-away-from-mastodon-and-activitypub-due-to-its-soon-post-editing-functionality-being-a-large-avenue-for-abuse.html">novimatrem.gitlab.io/blog/2022/05/01/...</a>. Accessed 11 December 2026.</li>
+            <li id="ref-22">“I’m Inviting you to join diaspora* with me, to enjoy social media once again”. <em>novimatrem.gitlab.io</em>. Published 12 April 2023 (edited early June 2023). <a href="https://novimatrem.gitlab.io/blog/2023/04/12/inviting-you-to-join-diaspora-to-enjoy-social-media-once-again.html">novimatrem.gitlab.io/blog/2023/04/12/...</a>. Accessed 11 December 2026.</li>
+            <li id="ref-23">“novi's moved, check bio (@novichan@fosstodon.org)”. <em>Fosstodon</em>. <a href="https://fosstodon.org/@novichan">fosstodon.org/@novichan</a>. Accessed 11 December 2026.</li>
+            <li id="ref-24">“Just play some trackmania!”. <em>Steam Community</em>. <a href="https://steamcommunity.com/groups/tmnf/discussions/0/1697168437872039985/">steamcommunity.com/groups/tmnf/discussions/...</a>. Accessed 11 December 2026.</li>
+            <li id="ref-25">“Got & looks good, but yet to play (click title for more)”. <em>itch.io</em>. Collection by zoeyglobe. <a href="https://itch.io/c/1131173/got-looks-good-but-yet-to-play-click-title-for-more">itch.io/c/1131173/...</a>. Accessed 11 December 2026.</li>
+            <li id="ref-26">“ZoeyGlobe”. <em>NetHack Scoreboard</em>. <a href="https://nethackscoreboard.org/players/Z/ZoeyGlobe.all.html">nethackscoreboard.org/players/Z/ZoeyGlobe.all.html</a>. Accessed 11 December 2026.</li>
+            <li id="ref-27">“ZoeyGlobe is part of World of Trucks!”. <em>World of Trucks</em>. <a href="https://www.worldoftrucks.com/en/profile/3051940">worldoftrucks.com/en/profile/3051940</a>. Accessed 11 December 2026.</li>
+          </ol>
+          <div class="metadata"><strong>Editorial note:</strong> This profile is compiled from a wide range of self-published sources, including personal websites, blog posts, social media profiles, and project repositories. These sources are useful for documenting how the subject describes herself, her projects, and her experiences, but they are not independent third-party coverage. This page makes no claim about Wikipedia notability or official affiliation.</div>
+        </section>
+
+        <section id="talk">
+          <h2>Discussion</h2>
+          <div class="talk-note">This page is hosted independently. It does not have Wikipedia-style public editing or talk-page infrastructure. To suggest a correction, contact the site owner through the contact method published on <a href="https://novimatrem.uk/">the personal website</a>.</div>
+        </section>
+
+        <footer class="page-footer">
+          <span>Last page content review: 11 December 2026</span>
+          <span><a href="#top">Back to top ↑</a></span>
+        </footer>
+      </article>
+    </main>
+  </div>
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const tocToggle = document.getElementById('tocToggle');
+      const tocList = document.getElementById('tocList');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const sidebar = document.getElementById('sidebar');
+      const searchForm = document.getElementById('searchForm');
+      const searchInput = document.getElementById('searchInput');
+      let largeText = false;
+
+      tocToggle.addEventListener('click', () => {
+        const willHide = !tocList.classList.contains('hidden');
+        tocList.classList.toggle('hidden', willHide);
+        tocToggle.textContent = willHide ? '[show]' : '[hide]';
+        tocToggle.setAttribute('aria-expanded', String(!willHide));
+      });
+
+      mobileMenu.addEventListener('click', () => {
+        const isOpen = sidebar.classList.toggle('open');
+        mobileMenu.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      document.getElementById('appearanceButton').addEventListener('click', () => {
+        const isDark = root.getAttribute('data-theme') === 'dark';
+        if (isDark) root.removeAttribute('data-theme');
+        else root.setAttribute('data-theme', 'dark');
+      });
+
+      document.getElementById('fontButton').addEventListener('click', () => {
+        largeText = !largeText;
+        document.querySelector('main').style.fontSize = largeText ? '17.5px' : '';
+        document.getElementById('fontButton').textContent = largeText ? 'Use standard text size' : 'Use larger text';
+      });
+
+      document.getElementById('printButton').addEventListener('click', () => window.print());
+
+      function clearHighlights() {
+        document.querySelectorAll('mark.search-hit').forEach(mark => {
+          mark.replaceWith(document.createTextNode(mark.textContent));
+        });
+        document.getElementById('article').normalize();
+      }
+
+      searchForm.addEventListener('submit', event => {
+        event.preventDefault();
+        clearHighlights();
+        const query = searchInput.value.trim();
+        if (!query) return;
+        const article = document.getElementById('article');
+        const walker = document.createTreeWalker(article, NodeFilter.SHOW_TEXT, {
+          acceptNode(node) {
+            if (!node.nodeValue.trim() || node.parentElement.closest('script, style, mark, a[href^="#ref-"]')) return NodeFilter.FILTER_REJECT;
+            return NodeFilter.FILTER_ACCEPT;
+          }
+        });
+        const nodes = [];
+        while (walker.nextNode()) nodes.push(walker.currentNode);
+        const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const expression = new RegExp(escaped, 'gi');
+        let first = null;
+        nodes.forEach(node => {
+          if (!expression.test(node.nodeValue)) { expression.lastIndex = 0; return; }
+          expression.lastIndex = 0;
+          const fragment = document.createDocumentFragment();
+          let lastIndex = 0;
+          node.nodeValue.replace(expression, (match, offset) => {
+            fragment.append(document.createTextNode(node.nodeValue.slice(lastIndex, offset)));
+            const mark = document.createElement('mark');
+            mark.className = 'search-hit';
+            mark.textContent = match;
+            fragment.append(mark);
+            if (!first) first = mark;
+            lastIndex = offset + match.length;
+            return match;
+          });
+          fragment.append(document.createTextNode(node.nodeValue.slice(lastIndex)));
+          node.replaceWith(fragment);
+        });
+        if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        else alert('No matches found on this page.');
+      });
+    })();
+  </script>
+</body>
+</html>
