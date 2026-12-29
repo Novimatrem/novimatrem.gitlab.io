@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Novimatrem - Home</title>
+  <meta name="description" content="zoey Globe's site of things and words. Hobbyist Linux systems administrator, open-source software & web-developer, and free-software advocate.">
+  <meta name="author" content="zoey Globe">
+  <meta name="keywords" content="HTML,CSS,Novimatrem,Whitehat,Novi,novimatrem.uk,novichan,zoey,Globe,zoeyglobe,jordan,jordanglobe">
+  <link rel="canonical" href="https://novimatrem.uk/">
+
+  <style>
+    /* =====================================================================
+       2011 (Late Web 2.0) Aesthetic Stylesheet
+       ===================================================================== */
+
+    /* Reset & Box Sizing */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    ::selection {
+      background: #8fbc8f;
+      color: #111;
+    }
+    ::-moz-selection {
+      background: #8fbc8f;
+      color: #111;
+    }
+
+    /* Dark Carbon-Fiber / Diagonal Grid Outer Background */
+    body {
+      background-color: #1c1f24;
+      background-image:
+        linear-gradient(27deg, #15171b 5px, transparent 5px),
+        linear-gradient(207deg, #15171b 5px, transparent 5px),
+        linear-gradient(27deg, #22262c 5px, transparent 5px),
+        linear-gradient(207deg, #22262c 5px, transparent 5px),
+        linear-gradient(90deg, #191c20 10px, transparent 10px),
+        linear-gradient(#1b1e23 25%, #181a1f 25%, #181a1f 50%, transparent 50%, transparent 75%, #23272e 75%, #23272e);
+      background-size: 20px 20px;
+      background-position: 0 5px, 10px 0, 0 10px, 10px 5px, 0 0, 0 0;
+      font-family: "Lucida Grande", Verdana, "Trebuchet MS", Arial, sans-serif;
+      font-size: 12px;
+      line-height: 1.55;
+      color: #2b2b2b;
+      padding: 20px 10px 40px 10px;
+    }
+
+    a {
+      color: #c2276a;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Fixed-Width Centered Wrapper (920px, responsive on smaller screens) */
+    .wrapper {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      background: #e8ecef;
+      border-radius: 10px;
+      border: 1px solid #0e1013;
+      box-shadow:
+        0 8px 28px rgba(0, 0, 0, 0.75),
+        inset 0 1px 0 rgba(255, 255, 255, 0.85);
+      overflow: hidden;
+    }
+
+    /* =====================================================================
+       Header & Glossy Web 2.0 Navigation Bar
+       ===================================================================== */
+    .site-header {
+      background: linear-gradient(to bottom, #3a404a 0%, #262a31 50%, #1d2026 51%, #15171b 100%);
+      border-bottom: 1px solid #0d0e11;
+      padding: 18px 24px 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    }
+
+    .brand-title {
+      font-family: "Trebuchet MS", "Lucida Grande", Arial, sans-serif;
+      font-size: 26px;
+      font-weight: bold;
+      color: #ffffff;
+      text-shadow: 0 -1px 0 #000000, 0 2px 6px rgba(0, 0, 0, 0.6);
+      letter-spacing: -0.5px;
+    }
+    .brand-title span.accent-green {
+      color: #8fbc8f;
+    }
+    .brand-title span.accent-pink {
+      color: #ff7eb7;
+    }
+    .brand-tagline {
+      font-size: 11px;
+      color: #b5bec9;
+      text-shadow: 0 -1px 0 #000;
+      margin-top: 2px;
+    }
+
+    .header-status-pill {
+      background: linear-gradient(to bottom, #2f353d 0%, #1f2329 100%);
+      border: 1px solid #111316;
+      border-radius: 20px;
+      padding: 5px 12px;
+      color: #d8e1ea;
+      font-size: 11px;
+      text-shadow: 0 -1px 0 #000;
+      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6), 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+    .header-status-pill .dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: #6ee06e;
+      border-radius: 50%;
+      margin-right: 6px;
+      box-shadow: 0 0 6px #49c949;
+      vertical-align: middle;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      background: linear-gradient(to bottom, #545b66 0%, #3d434d 49%, #2f343c 50%, #24282f 100%);
+      border-top: 1px solid #6f7785;
+      border-bottom: 1px solid #111317;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: stretch;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+    }
+
+    .navbar a {
+      display: inline-block;
+      padding: 10px 20px;
+      color: #f0f4f8;
+      font-size: 12px;
+      font-weight: bold;
+      text-shadow: 0 -1px 0 #14171c;
+      border-right: 1px solid #1c1f25;
+      border-left: 1px solid rgba(255, 255, 255, 0.1);
+      text-decoration: none;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .navbar a:first-child {
+      border-left: none;
+    }
+    .navbar a:hover,
+    .navbar a.active {
+      background: linear-gradient(to bottom, #7fb07f 0%, #5e945e 49%, #4b7d4b 50%, #3e6b3e 100%);
+      color: #ffffff;
+      text-shadow: 0 -1px 0 #264726;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+
+    /* =====================================================================
+       Two-Column Content Layout
+       ===================================================================== */
+    .main-container {
+      padding: 18px;
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      background: linear-gradient(to bottom, #f2f5f7 0%, #dfe5ea 100%);
+    }
+
+    .content-col {
+      flex: 1;
+      min-width: 0;
+      width: 620px;
+    }
+
+    .sidebar-col {
+      width: 260px;
+      flex-shrink: 0;
+    }
+
+    /* Classic 2011 Panel / Card Box */
+    .panel {
+      background: #ffffff;
+      border: 1px solid #b8c2cc;
+      border-radius: 7px;
+      margin-bottom: 16px;
+      box-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+      overflow: hidden;
+    }
+
+    .panel-header {
+      background: linear-gradient(to bottom, #f7f9fb 0%, #e1e6ec 50%, #d3dae3 51%, #cfd6e0 100%);
+      border-bottom: 1px solid #b4bec9;
+      padding: 8px 13px;
+      font-size: 12px;
+      font-weight: bold;
+      color: #36414d;
+      text-shadow: 0 1px 0 #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .panel-header.pink {
+      background: linear-gradient(to bottom, #ff9ecc 0%, #ff7eb7 50%, #f065a4 51%, #e05393 100%);
+      border-bottom-color: #c7427f;
+      color: #ffffff;
+      text-shadow: 0 -1px 0 #a12961;
+    }
+    .panel-header.green {
+      background: linear-gradient(to bottom, #a5cfa5 0%, #8fbc8f 50%, #7aa87a 51%, #6b996b 100%);
+      border-bottom-color: #568056;
+      color: #ffffff;
+      text-shadow: 0 -1px 0 #3a5c3a;
+    }
+
+    .panel-body {
+      padding: 13px 14px;
+    }
+
+    /* =====================================================================
+       Hero / Welcome Box (Glossy Web 2.0 Accent)
+       ===================================================================== */
+    .hero-box {
+      background: linear-gradient(to bottom, #2c313a 0%, #23272e 55%, #1d2026 100%);
+      border: 1px solid #14171c;
+      border-radius: 8px;
+      padding: 18px;
+      margin-bottom: 16px;
+      color: #edf2f7;
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      box-shadow:
+        0 3px 10px rgba(0, 0, 0, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      position: relative;
+    }
+
+    .hero-box::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(to right, #8fbc8f, #ff7eb7, #8fbc8f);
+      border-radius: 7px 7px 0 0;
+    }
+
+    /* Polaroid / Thick Glossy Avatar Frame */
+    .avatar-frame {
+      background: linear-gradient(to bottom, #ffffff 0%, #e5e9ee 100%);
+      padding: 6px;
+      border-radius: 6px;
+      border: 1px solid #99a3ad;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.55);
+      flex-shrink: 0;
+      text-align: center;
+    }
+    .avatar-frame img {
+      width: 112px;
+      height: 112px;
+      object-fit: cover;
+      display: block;
+      border-radius: 3px;
+      border: 1px solid #bcc4cd;
+      background: #222;
+    }
+    .avatar-caption {
+      font-size: 10px;
+      color: #555;
+      margin-top: 4px;
+      font-weight: bold;
+    }
+
+    .hero-text h1 {
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      font-size: 21px;
+      color: #ffffff;
+      text-shadow: 0 -1px 0 #000000;
+      margin-bottom: 6px;
+      line-height: 1.25;
+    }
+    .hero-subtitle {
+      font-size: 13px;
+      font-weight: bold;
+      color: #ff9ecc;
+      text-shadow: 0 -1px 0 #000000;
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+    .hero-subtitle span.proud {
+      display: inline-block;
+      font-size: 11px;
+      color: #c5d1db;
+      font-weight: normal;
+      font-style: italic;
+    }
+    .hero-bio {
+      font-size: 11.5px;
+      color: #d6dee6;
+      line-height: 1.5;
+    }
+
+    /* =====================================================================
+       Glossy Web 2.0 Pill / Bevelled Link Buttons
+       ===================================================================== */
+    .links-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .web2-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 13px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: bold;
+      color: #2b333d;
+      text-decoration: none;
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+      background: linear-gradient(to bottom, #ffffff 0%, #e9eef2 49%, #d9e1e8 50%, #cfd8e0 100%);
+      border: 1px solid #9eabb8;
+      box-shadow:
+        0 1px 3px rgba(0, 0, 0, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+    .web2-btn:hover {
+      text-decoration: none;
+      background: linear-gradient(to bottom, #ff9ecc 0%, #ff7eb7 49%, #f065a4 50%, #db4c8d 100%);
+      border-color: #b5326f;
+      color: #ffffff;
+      text-shadow: 0 -1px 0 #8a1d50;
+      box-shadow:
+        0 2px 5px rgba(219, 76, 141, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+    .web2-btn:active {
+      transform: translateY(1px);
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.25);
+    }
+    .web2-btn .btn-star {
+      color: #e6a800;
+      text-shadow: 0 1px 0 rgba(0, 0, 0, 0.2);
+      font-size: 13px;
+    }
+    .web2-btn:hover .btn-star {
+      color: #fff3b0;
+    }
+
+    /* Notice / Anti-troll Alert Box */
+    .notice-box {
+      background: #fff9e6;
+      border: 1px solid #e6cfa3;
+      border-left: 4px solid #e0a82e;
+      border-radius: 4px;
+      padding: 9px 12px;
+      font-size: 11px;
+      color: #5c481c;
+      margin-bottom: 12px;
+    }
+
+    .about-text p {
+      margin-bottom: 10px;
+      font-size: 12px;
+      color: #333a42;
+    }
+    .about-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .reminder-box {
+      background: #fdf2f7;
+      border: 1px solid #ebbcd1;
+      border-radius: 5px;
+      padding: 10px 12px;
+      margin-top: 10px;
+      font-size: 11.5px;
+      color: #542c3e;
+    }
+
+    /* Body Goals List */
+    .goals-list {
+      list-style: none;
+      padding: 0;
+    }
+    .goals-list li {
+      position: relative;
+      padding: 7px 10px 7px 26px;
+      margin-bottom: 6px;
+      background: #f5f8fa;
+      border: 1px solid #d4dde6;
+      border-radius: 5px;
+      font-size: 12px;
+      color: #2f3740;
+    }
+    .goals-list li:last-child {
+      margin-bottom: 0;
+    }
+    .goals-list li::before {
+      content: "✔";
+      position: absolute;
+      left: 9px;
+      top: 7px;
+      color: #5a945a;
+      font-weight: bold;
+      font-size: 12px;
+    }
+
+    /* AskMeSomething Embed Container */
+    .ama-frame-wrapper {
+      background: #f0f3f6;
+      border: 1px solid #c4ced8;
+      border-radius: 6px;
+      padding: 8px;
+      box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+    .ama-frame-wrapper iframe {
+      width: 100%;
+      min-height: 220px;
+      border: 0;
+      border-radius: 4px;
+      background: #ffffff;
+    }
+
+    /* =====================================================================
+       Sidebar Widgets
+       ===================================================================== */
+    .badge-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pride-badge {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 10px;
+      font-weight: bold;
+      color: #ffffff;
+      text-decoration: none;
+      text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(0, 0, 0, 0.28);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 1px 2px rgba(0, 0, 0, 0.15);
+    }
+    .pride-badge:hover {
+      text-decoration: none;
+      filter: brightness(1.08);
+    }
+    .badge-trans {
+      background: linear-gradient(to bottom, #5bcefa 0%, #f5a9b8 50%, #5bcefa 100%);
+      color: #1f2933;
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.7);
+    }
+    .badge-pan {
+      background: linear-gradient(to bottom, #ff218c 0%, #ffd800 50%, #21b1ff 100%);
+      color: #1f1f1f;
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.7);
+    }
+    .badge-poly {
+      background: linear-gradient(to bottom, #1c92d2 0%, #c93838 55%, #232526 100%);
+    }
+    .badge-transgirl {
+      background: linear-gradient(to bottom, #ff99cc 0%, #ff5ea8 100%);
+    }
+    .badge-lgbtqia {
+      background: linear-gradient(to right, #e40303, #ff8c00, #ffed00, #008026, #004dff, #750787);
+    }
+    .badge-pacifist {
+      background: linear-gradient(to bottom, #8fbc8f 0%, #557a55 100%);
+    }
+
+    /* Contact Readonly Input */
+    .inset-input {
+      width: 100%;
+      padding: 6px 8px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 11px;
+      font-weight: bold;
+      color: #222;
+      background: #f5f7fa;
+      border: 1px solid #9aa5b1;
+      border-radius: 4px;
+      box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.14);
+      margin-bottom: 7px;
+    }
+    .copy-btn {
+      width: 100%;
+      justify-content: center;
+      font-size: 11px;
+      padding: 5px 10px;
+      margin-bottom: 9px;
+    }
+    .email-tip {
+      font-size: 10.5px;
+      color: #55606b;
+      line-height: 1.4;
+    }
+
+    /* Interactive CSS Penguin Boop Toggle */
+    .boop-box {
+      text-align: center;
+      padding-top: 8px;
+      margin-top: 10px;
+      border-top: 1px dashed #cbd3dc;
+    }
+    .penguin-state {
+      display: none;
+    }
+    .penguin-display {
+      display: inline-block;
+      cursor: pointer;
+      user-select: none;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: linear-gradient(to bottom, #ffffff 0%, #e4ebf0 100%);
+      border: 1px solid #aeb8c2;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12), inset 0 1px 0 #fff;
+      transition: all 0.15s ease;
+    }
+    .penguin-display:hover {
+      border-color: #ff7eb7;
+      box-shadow: 0 2px 8px rgba(255, 126, 183, 0.45);
+    }
+    .penguin-emoji {
+      font-size: 36px;
+      display: block;
+      line-height: 1;
+      margin-bottom: 4px;
+      transition: transform 0.2s cubic-bezier(0.18, 0.89, 0.32, 1.28);
+    }
+    .penguin-label {
+      font-size: 11px;
+      font-weight: bold;
+      color: #44505c;
+    }
+    .penguin-state:checked + .penguin-display {
+      background: linear-gradient(to bottom, #ffe0ee 0%, #ffc2dc 100%);
+      border-color: #e05393;
+    }
+    .penguin-state:checked + .penguin-display .penguin-emoji {
+      transform: scale(1.18) rotate(-6deg);
+    }
+    .penguin-state:checked + .penguin-display .penguin-label::after {
+      content: " ♥ Booped!";
+      color: #c2276a;
+    }
+    .penguin-state:not(:checked) + .penguin-display .penguin-label::after {
+      content: " (Click to boop!)";
+    }
+
+    /* Classic 2011 Flip-Clock / Glossy Badge Counter */
+    .countup {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+      text-align: center;
+    }
+    .counter-unit {
+      background: linear-gradient(to bottom, #2c3138 0%, #1d2025 50%, #14161a 51%, #1b1e23 100%);
+      border: 1px solid #0e1013;
+      border-radius: 5px;
+      padding: 6px 4px;
+      color: #ffffff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 1px 2px rgba(0, 0, 0, 0.25);
+    }
+    .counter-unit .num {
+      display: block;
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      font-size: 18px;
+      font-weight: bold;
+      color: #ff9ecc;
+      text-shadow: 0 -1px 0 #000;
+      line-height: 1.15;
+    }
+    .counter-unit .lbl {
+      display: block;
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #aeb8c2;
+      margin-top: 2px;
+    }
+
+    /* Support Link Button */
+    .support-btn {
+      display: block;
+      text-align: center;
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: linear-gradient(to bottom, #ff9ecc 0%, #ff7eb7 50%, #eb5c9b 51%, #d64886 100%);
+      border: 1px solid #b5326f;
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 11.5px;
+      text-shadow: 0 -1px 0 #8a1d50;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 2px 4px rgba(0, 0, 0, 0.18);
+    }
+    .support-btn:hover {
+      text-decoration: none;
+      filter: brightness(1.06);
+    }
+
+    /* =====================================================================
+       Classic 2011 Footer
+       ===================================================================== */
+    .site-footer {
+      background: linear-gradient(to bottom, #2f343c 0%, #1d2026 100%);
+      border-top: 1px solid #0e1013;
+      color: #b5bec9;
+      text-align: center;
+      padding: 14px 20px;
+      font-size: 11px;
+      text-shadow: 0 -1px 0 #000000;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+    .site-footer .linux-badge {
+      display: inline-block;
+      margin-top: 5px;
+      padding: 2px 8px;
+      background: #14171c;
+      border: 1px solid #3c434f;
+      border-radius: 3px;
+      color: #8fbc8f;
+      font-size: 10.5px;
+      font-weight: bold;
+    }
+
+    /* Custom 2011-style Modal Dialog (replaces alert) */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+      padding: 15px;
+    }
+    .modal-overlay.show {
+      display: flex;
+    }
+    .modal-box {
+      background: #ffffff;
+      border: 2px solid #2b3038;
+      border-radius: 8px;
+      width: 100%;
+      max-width: 340px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65);
+      overflow: hidden;
+    }
+    .modal-body {
+      padding: 16px;
+      text-align: center;
+      font-size: 12.5px;
+      color: #2b2b2b;
+    }
+
+    /* Responsive Fallback for Mobile Devices */
+    @media (max-width: 780px) {
+      .main-container {
+        flex-direction: column;
+      }
+      .content-col,
+      .sidebar-col {
+        width: 100%;
+      }
+      .hero-box {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+    <!-- ==================== HEADER ==================== -->
+    <header class="site-header">
+      <div>
+        <div class="brand-title">
+          <span class="accent-green">💚</span> Novimatrem<span class="accent-pink">.uk</span>
+        </div>
+        <div class="brand-tagline">zoey Globe's site of things and words &bull; Open-source &amp; free-software advocate</div>
+      </div>
+      <div class="header-status-pill">
+        <span class="dot"></span>Pronouns: <strong>she/her</strong>
+      </div>
+    </header>
+
+    <!-- ==================== NAVIGATION BAR ==================== -->
+    <nav class="navbar">
+      <a class="active" href="https://novimatrem.uk">Home</a>
+      <a href="https://novimatrem.uk/wiki" target="_blank">Wiki</a>
+      <a href="https://novimatrem.uk/videos" target="_blank">YouTube</a>
+      <a href="https://novimatrem.uk/repos" target="_blank">Git Repos</a>
+      <a href="https://novimatrem.wordpress.com" target="_blank">WordPress</a>
+      <a href="https://novimatrem.uk/support" target="_blank">Support Me</a>
+    </nav>
+
+    <!-- ==================== MAIN TWO-COLUMN LAYOUT ==================== -->
+    <div class="main-container">
+
+      <!-- LEFT MAIN CONTENT AREA (~620px) -->
+      <main class="content-col">
+
+        <!-- Hero / Welcome Box -->
+        <section class="hero-box">
+          <div class="avatar-frame" title="Click to open in new tab">
+            <a target="_blank" href="https://novimatrem.uk/assets/images/avatar/profile.png">
+              <img
+                src="https://novimatrem.uk/assets/images/avatar/profile.png"
+                alt="A selfie style photo of zoey Globe."
+                onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22 viewBox=%220 0 120 120%22%3E%3Crect width=%22120%22 height=%22120%22 fill=%22%232a3038%22/%3E%3Ctext x=%2250%25%22 y=%2246%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-size=%2242%22%3E%F0%9F%90%88%3C/text%3E%3Ctext x=%2250%25%22 y=%2276%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22Arial,sans-serif%22 font-size=%2213%22 font-weight=%22bold%22 fill=%22%23ff9ecc%22%3Ezoey Globe%3C/text%3E%3C/svg%3E';"
+              >
+            </a>
+            <div class="avatar-caption">zoey Globe</div>
+          </div>
+          <div class="hero-text">
+            <h1>Hi, I'm zoey Globe (Novimatrem)</h1>
+            <div class="hero-subtitle">
+              a trans, pan, polyam, cat-kin (otherkin) girl,<br>
+              and fat acceptance advocate. <span class="proud">(and proud of it!)</span>
+            </div>
+            <p class="hero-bio">
+              I’m a sleepy web dev, video-maker, writer, &amp; scripter. I put my heart and soul into
+              the things I do, &amp; strive to create great stuff to the best of my ability in various media types.
+              I'm a little empty-headed, sometimes, but I mean well- and I try my best.
+            </p>
+          </div>
+        </section>
+
+        <!-- Where to Find Me / Links Section -->
+        <section class="panel" id="socialreboot">
+          <div class="panel-header pink">
+            <span>★ Where to Find Me</span>
+            <span style="font-size:10px; font-weight:normal;">Primary Links &amp; Profiles</span>
+          </div>
+          <div class="panel-body">
+            <div class="links-grid">
+              <a class="web2-btn" href="https://novimatrem.uk/videos" target="_blank">
+                <span class="btn-star">⭐</span> YouTube
+              </a>
+              <a class="web2-btn" href="https://novimatrem.uk/repos" target="_blank">
+                <span class="btn-star">⭐</span> Git (Repos)
+              </a>
+              <a class="web2-btn" href="https://novimatrem.deviantart.com" target="_blank">
+                <span class="btn-star">⭐</span> DeviantArt
+              </a>
+              <a class="web2-btn" href="https://novimatrem.wordpress.com" target="_blank">
+                <span class="btn-star">⭐</span> WordPress
+              </a>
+              <button type="button" class="web2-btn" onclick="openStoatModal()">
+                <span class="btn-star">⭐</span> Stoat
+              </button>
+              <a class="web2-btn" href="https://stt.gg/cza3EhZ9" target="_blank">
+                <span class="btn-star">⭐</span> Stoat Server
+              </a>
+              <a class="web2-btn" href="https://askmesomething.io/user_d7f14d05942d" target="_blank">
+                <span class="btn-star">⭐</span> AskMeSomething (AMA)
+              </a>
+              <a class="web2-btn" href="https://novimatrem.uk/wiki" target="_blank">
+                <span class="btn-star">⭐</span> Novimatrem Wiki
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- About / Notes Panel -->
+        <section class="panel">
+          <div class="panel-header">
+            <span>About &amp; Notes</span>
+          </div>
+          <div class="panel-body about-text">
+            <div class="notice-box">
+              <strong>▲ Note:</strong> My online profiles and such are littered with harassment towards me, they're trying to mess up the place, ignore 'em.
+              Don't feed the trolls. They aim to spread upset, and they fail to manage that, so just give them no attention &amp; they get bored.
+            </div>
+            <p>
+              I'm an open-source advocate, and recommend and prioritise the use of libre software where possible.
+            </p>
+            <p>
+              My real name is <strong>zoey</strong> - you're welcome to call me that if you wish to not say my 'gamer username'.
+              And yes, I have both. How’s THAT for redundancy?<br>
+              (also I should note that I'm <strong>polyamorous</strong>, so- if you don't like that, heck the funk off)
+            </p>
+            <p>
+              Please go easy on me, I am newly back to the internet after years of taking a break because of harassment, and I really genuinely don't have many qualities that would be considered something to hate someone for, thank mew 💚 ily
+            </p>
+            <div class="reminder-box">
+              A reminder that you are allowed to be yourself, regardless of weight, regardless of body shape. A lot try to conflate people being large with them being sexual, especially beyond a certain size, or at least claim that, perhaps as an attempt to push us out of being allowed in societal spaces. Being fat is not inherently sexual in any way, that view is in the eye of the beholder. You can be any weight and still be valid, allowed, and free to exist in society. I’ve got your back.
+            </div>
+          </div>
+        </section>
+
+        <!-- Body Goals Panel -->
+        <section class="panel">
+          <div class="panel-header green">
+            <span>Body Goals Currently</span>
+          </div>
+          <div class="panel-body">
+            <ul class="goals-list">
+              <li>Continue to gain even more weight.</li>
+              <li>Work on eliminating the constant leg pain I feel whenever I am standing, so I can remain mobile enough to keep getting food &amp; drink myself.</li>
+              <li>Work on eliminating the constant notable exhaustion in my arms, so I can remain mobile enough to continue using the computer.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- AskMeSomething Embed Box -->
+        <section class="panel">
+          <div class="panel-header">
+            <span>Ask Me Something (AMA)</span>
+            <a href="https://askmesomething.io/user_d7f14d05942d" target="_blank" style="font-size:10px; font-weight:normal;">Open in new tab &raquo;</a>
+          </div>
+          <div class="panel-body">
+            <div class="ama-frame-wrapper">
+              <iframe
+                src="https://askmesomething.io/embed/user_d7f14d05942d"
+                id="askmesomething-embed"
+                title="AskMeSomething Embed"
+                scrolling="no"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- RIGHT SIDEBAR (~260px) -->
+      <aside class="sidebar-col">
+
+        <!-- Badges & Pride Widget -->
+        <section class="panel">
+          <div class="panel-header green">
+            <span>Badges &amp; Pride</span>
+          </div>
+          <div class="panel-body">
+            <div class="badge-list">
+              <a class="pride-badge badge-trans" target="_blank" href="https://www.urbandictionary.com/define.php?term=trans%2A" title="Trans pride! - out & proud since May 1st 2016">Trans Pride</a>
+              <a class="pride-badge badge-pan" target="_blank" href="https://en.wikipedia.org/wiki/Pansexuality" title="Pansexual pride!">Pansexual</a>
+              <a class="pride-badge badge-poly" target="_blank" href="https://en.wikipedia.org/wiki/Polyamory" title="Polyamory pride!">Polyamory</a>
+              <a class="pride-badge badge-transgirl" target="_blank" href="https://en.wikipedia.org/wiki/Trans_woman" title="Trans girl ♀ - out & proud since May 1st 2016">Trans Girl ♀</a>
+              <a class="pride-badge badge-lgbtqia" target="_blank" href="https://en.wikipedia.org/wiki/LGBTQIA+" title="LGBTQIA+ pride!">LGBTQIA+</a>
+              <a class="pride-badge badge-pacifist" target="_blank" href="https://www.dictionary.com/browse/pacifist" title="Peaceful pacifist">Pacifist</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact Me Widget -->
+        <section class="panel">
+          <div class="panel-header pink">
+            <span>Contact Me</span>
+          </div>
+          <div class="panel-body">
+            <label for="contact-email" style="font-size:11px; font-weight:bold; display:block; margin-bottom:4px;">Email Address:</label>
+            <input type="text" id="contact-email" value="TheNovimatrem@protonmail.ch" class="inset-input" readonly>
+            <button type="button" class="web2-btn copy-btn" id="copy-email-btn" onclick="copyEmail()">Copy Email Address</button>
+            <p class="email-tip">
+              Think you're not a fan of email? An
+              <a href="https://www.thunderbird.net/" target="_blank">email client</a>
+              could make it easier and nicer for you!
+            </p>
+          </div>
+        </section>
+
+        <!-- Site Counter / Uptime Widget -->
+        <section class="panel">
+          <div class="panel-header">
+            <span>Time Since Dec 25, 2022</span>
+          </div>
+          <div class="panel-body">
+            <div class="countup" id="countup1">
+              <div class="counter-unit">
+                <span class="num days">0</span>
+                <span class="lbl">Days</span>
+              </div>
+              <div class="counter-unit">
+                <span class="num hours">0</span>
+                <span class="lbl">Hours</span>
+              </div>
+              <div class="counter-unit">
+                <span class="num minutes">0</span>
+                <span class="lbl">Mins</span>
+              </div>
+              <div class="counter-unit">
+                <span class="num seconds">0</span>
+                <span class="lbl">Secs</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Support & Boop Widget -->
+        <section class="panel">
+          <div class="panel-header">
+            <span>Support &amp; Boop</span>
+          </div>
+          <div class="panel-body">
+            <a class="support-btn" href="https://novimatrem.uk/support" target="_blank">
+              (Support me financially, should you desire)
+            </a>
+            <div class="boop-box">
+              <input type="checkbox" id="boop-control" class="penguin-state" autocomplete="off">
+              <label for="boop-control" class="penguin-display">
+                <span class="penguin-emoji">🐧</span>
+                <span class="penguin-label">Penguin</span>
+              </label>
+            </div>
+          </div>
+        </section>
+
+      </aside>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <div>Site &copy; <span id="year">2026</span> zoey Globe. Futa pride!</div>
+      <div class="linux-badge">&gt; Linux powered since 2015</div>
+    </footer>
+  </div>
+
+  <!-- Custom 2011-style Modal for Stoat Username (replaces alert()) -->
+  <div class="modal-overlay" id="stoat-modal" onclick="closeStoatModal(event)">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <div class="panel-header pink">
+        <span>Stoat Username</span>
+        <button type="button" onclick="closeStoatModal()" style="background:none;border:none;color:#fff;font-weight:bold;cursor:pointer;font-size:14px;">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p style="margin-bottom:10px;">My Stoat username is:</p>
+        <input type="text" class="inset-input" value="novimatrem#5397" readonly style="text-align:center;">
+        <button type="button" class="web2-btn" style="margin-top:6px;" onclick="closeStoatModal()">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Dynamic copyright year
+    document.getElementById("year").innerHTML = new Date().getFullYear();
+
+    // Classic Count Up from Dec 25, 2022 20:00:00
+    function countUpFromTime(countFrom, id) {
+      var start = new Date(countFrom).getTime();
+      var now = new Date().getTime();
+      var timeDifference = Math.max(0, now - start);
+
+      var secondsInADay = 60 * 60 * 1000 * 24;
+      var secondsInAHour = 60 * 60 * 1000;
+
+      var days = Math.floor(timeDifference / secondsInADay);
+      var hours = Math.floor((timeDifference % secondsInADay) / secondsInAHour);
+      var mins = Math.floor(((timeDifference % secondsInADay) % secondsInAHour) / (60 * 1000));
+      var secs = Math.floor((((timeDifference % secondsInADay) % secondsInAHour) % (60 * 1000)) / 1000);
+
+      var idEl = document.getElementById(id);
+      if (idEl) {
+        idEl.getElementsByClassName("days")[0].innerHTML = days;
+        idEl.getElementsByClassName("hours")[0].innerHTML = hours;
+        idEl.getElementsByClassName("minutes")[0].innerHTML = mins;
+        idEl.getElementsByClassName("seconds")[0].innerHTML = secs;
+      }
+
+      clearTimeout(countUpFromTime.interval);
+      countUpFromTime.interval = setTimeout(function () {
+        countUpFromTime(countFrom, id);
+      }, 1000);
+    }
+
+    // Copy email using document.execCommand for broad compatibility
+    function copyEmail() {
+      var input = document.getElementById("contact-email");
+      var btn = document.getElementById("copy-email-btn");
+      input.select();
+      input.setSelectionRange(0, 99999);
+      try {
+        document.execCommand("copy");
+        btn.textContent = "Copied!";
+        setTimeout(function () {
+          btn.textContent = "Copy Email Address";
+        }, 1800);
+      } catch (e) {
+        btn.textContent = "Select & Copy Above";
+      }
+    }
+
+    // Modal handlers for Stoat username
+    function openStoatModal() {
+      document.getElementById("stoat-modal").classList.add("show");
+    }
+    function closeStoatModal() {
+      document.getElementById("stoat-modal").classList.remove("show");
+    }
+
+    // Start count-up timer on load
+    window.onload = function () {
+      countUpFromTime("Dec 25, 2022 20:00:00", "countup1");
+    };
+  </script>
+</body>
+</html>
